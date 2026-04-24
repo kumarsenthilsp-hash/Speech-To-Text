@@ -1,0 +1,8 @@
+{
+  "name": "ScribeAI",
+  "description": "AI-powered meeting assistant that listens, summarizes, and answers questions from your meetings in real-time.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}

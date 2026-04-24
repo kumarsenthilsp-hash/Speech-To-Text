@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-primary: #3B82F6;
+  --color-brand-bg: #F9FAFB;
+  --color-brand-card: #FFFFFF;
+  --color-brand-text-main: #111827;
+  --color-brand-text-sub: #6B7280;
+  --color-brand-border: #E5E7EB;
+  --color-brand-accent-bg: #EFF6FF;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-brand-bg text-brand-text-main;
+  }
+}
+
+.markdown-body h1 { @apply text-2xl font-bold mb-4 text-brand-text-main; }
+.markdown-body h2 { @apply text-xl font-bold mb-3 mt-6 text-brand-text-main; }
+.markdown-body p { @apply mb-3 leading-relaxed text-brand-text-sub; }
+.markdown-body ul { @apply list-none pl-0 mb-4; }
+.markdown-body li { @apply relative pl-5 mb-3 text-sm leading-relaxed text-brand-text-sub before:content-[''] before:absolute before:left-0 before:top-2 before:w-1.5 before:h-1.5 before:bg-brand-primary before:rounded-full; }
