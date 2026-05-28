@@ -204,7 +204,7 @@ export default function App() {
             </div>
             <textarea 
               rows={3}
-              placeholder='e.g. ".net interview", "System architecture review"' 
+              placeholder='e.g. ".net", "System architecture review"' 
               className="w-full text-[11px] p-2 border border-brand-border rounded-md focus:outline-none focus:border-brand-primary bg-transparent resize-none leading-relaxed"
               value={priorContext}
               onChange={(e) => setPriorContext(e.target.value)}
